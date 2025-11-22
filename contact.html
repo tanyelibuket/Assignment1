@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Buket Tanyeli - Personal Website</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1><a href="index.html">Buket Tanyeli - Personal Website</a></h1>
+                </div>
+                <nav class="main-nav">
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="contact.html" class="active">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="container">
+                <h1>Get In Touch</h1>
+                <p>I'd love to hear from you! Feel free to reach out</p>
+            </div>
+        </section>
+
+        <section class="page-content">
+            <div class="card">
+                <h2>Contact Information</h2>
+                <div class="grid">
+                    <div class="grid-item">
+                        <h3><i class="fas fa-user"></i> Student Information</h3>
+                        <p><strong>Name:</strong> Buket Tanyeli</p>
+                        <p><strong>Student Number:</strong> 77731</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3><i class="fas fa-envelope"></i> Email</h3>
+                        <p>For inquiries, please use the contact form below or reach out via email.</p>
+                    </div>
+                    <div class="grid-item">
+                        <h3><i class="fas fa-globe"></i> Website</h3>
+                        <p>This website is hosted on GitHub Pages and is publicly accessible.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>Send a Message</h2>
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+
+            <div class="card">
+                <h2>Connect on Social Media</h2>
+                <p>You can also find me on various social media platforms:</p>
+                <div class="grid">
+                    <div class="grid-item" style="text-align: center;">
+                        <i class="fab fa-github" style="font-size: 3rem; color: var(--primary-pink); margin-bottom: 1rem;"></i>
+                        <h3>GitHub</h3>
+                        <p>Check out my code repositories and projects</p>
+                    </div>
+                    <div class="grid-item" style="text-align: center;">
+                        <i class="fab fa-linkedin" style="font-size: 3rem; color: var(--primary-pink); margin-bottom: 1rem;"></i>
+                        <h3>LinkedIn</h3>
+                        <p>Connect with me professionally</p>
+                    </div>
+                    <div class="grid-item" style="text-align: center;">
+                        <i class="fas fa-envelope" style="font-size: 3rem; color: var(--primary-pink); margin-bottom: 1rem;"></i>
+                        <h3>Email</h3>
+                        <p>Send me a direct message</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                <h2>About This Website</h2>
+                <p><strong>Assignment Details:</strong></p>
+                <ul>
+                    <li>Built using GitHub Pages with HTML, CSS, JavaScript</li>
+                    <li>Features at least 5 web pages</li>
+                    <li>Pink-themed design</li>
+                    <li>Responsive and modern layout</li>
+                    <li>Student: Buket Tanyeli (77731)</li>
+                </ul>
+                <p style="margin-top: 1rem;">This website serves as Assignment 1, demonstrating proficiency in creating static websites using GitHub Pages.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2025 Buket Tanyeli. All rights reserved.</p>
+                <p>Student No: 77731</p>
+                <div class="social-links">
+                    <a href="https://github.com" target="_blank" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:buket.tanyeli@example.com" aria-label="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! (Note: This is a demo form. In a production environment, this would send the message to a server.)');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
